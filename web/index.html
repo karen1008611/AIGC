@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#17171c" />
+    <title>映序 · 视频创作台</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <i class="brandmark"></i>映序 <small>FRAME STUDIO</small>
+      </div>
+      <span class="divider"></span
+      ><button id="projectName" title="重命名项目"></button
+      ><span id="saveState" aria-live="polite"></span>
+      <div class="push"></div>
+      <button id="apiStatus" class="quiet">模型设置</button
+      ><button class="primary" id="export">⇧　导出成片</button>
+    </header>
+    <div class="app">
+      <nav>
+        <button id="navCanvas" title="创作画布"><b>⌘</b>画布</button
+        ><button id="navAssets"><b>▧</b>素材</button
+        ><button id="navEdit"><b>▤</b>剪辑</button>
+        <div class="push"></div>
+        <button id="navJobs"><b>≋</b>任务</button>
+      </nav>
+      <main>
+        <section class="bar">
+          <div>
+            <small id="viewLabel">NODE CANVAS</small>
+            <h1 id="viewName">创作画布</h1>
+          </div>
+          <div class="push"></div>
+          <button id="upload">＋ 导入素材</button
+          ><button id="newShot">＋ 新镜头</button>
+        </section>
+        <section id="surface">
+          <div id="world"></div>
+          <div id="zoom">
+            <button id="overview">全局画布</button>
+            <button id="minus" aria-label="缩小">−</button
+            ><button id="scale" title="适配画布"></button
+            ><button id="plus" aria-label="放大">＋</button>
+          </div>
+        </section>
+        <section id="editor" hidden></section>
+        <section id="timeline">
+          <div class="timelineHead">
+            <strong>镜头序列</strong><span id="total" class="mono"></span>
+            <div class="push"></div>
+            <button id="preview">▷　预览全片</button>
+          </div>
+          <div id="film"></div>
+        </section>
+      </main>
+      <aside id="inspector"></aside>
+    </div>
+    <dialog id="dialog">
+      <div class="dialogHead">
+        <h2 id="dialogTitle"></h2>
+        <button id="close" aria-label="关闭">×</button>
+      </div>
+      <div id="dialogBody"></div>
+    </dialog>
+    <div id="notice" role="status"></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
